@@ -1,7 +1,7 @@
 import { GoogleGenAI } from '@google/genai';
 import { getOfficialRupPackages, getRiskConfig, listOfficialExecutionRecords, listOfficialFindings } from './db.ts';
 import { assessPackageRisk, summarizeByOpd } from '../src/shared/riskEngine.ts';
-import { SIMULATION_EXECUTION_RECORDS, SIMULATION_RUP_PACKAGES } from '../src/data/simulationData.ts';
+import { SIMULATION_EXECUTION_RECORDS, SIMULATION_RUP_PACKAGES } from '../src/shared/simulationData.ts';
 import type { DataMode, PackageRiskAssessment, RupPackage } from '../src/shared/types.ts';
 
 function getAiClient(): GoogleGenAI {

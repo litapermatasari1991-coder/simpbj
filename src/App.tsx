@@ -33,7 +33,7 @@ import {
   SIMULATION_POKIR_PROPOSALS,
   SIMULATION_RUP_CHANGES,
   SIMULATION_RUP_PACKAGES,
-} from './data/simulationData.ts';
+} from './shared/simulationData.ts';
 import { assessPackageRisk, DEFAULT_RISK_CONFIG } from './shared/riskEngine.ts';
 import type {
   AppSettings,
