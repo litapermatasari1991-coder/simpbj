@@ -1,0 +1,6 @@
+{
+  "name": "SI-MONPBJ — Monitoring PBJ Kabupaten Karawang",
+  "description": "Sistem Informasi Monitoring Pengadaan Barang dan Jasa Inspektorat Daerah Kabupaten Karawang. Pengadaan Transparan, Akuntabel, dan Berintegritas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
